@@ -15,7 +15,7 @@ server {
 
     server_name ${SNIKKET_DOMAIN_ASCII};
 
-    include "/etc/nginx/snippets/snikket-common.conf";
+    include "/run/snikket-proxy/snikket-common.conf";
 }
 
 server {
